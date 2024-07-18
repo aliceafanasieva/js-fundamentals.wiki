@@ -1,1 +1,3 @@
-Welcome to the js-fundamentals wiki!
+Welcome to the js-fundamentals wiki! In deze blog ga ik documentatie doen van de gevolgde lessen uit [learnjavascript.online](https://learnjavascript.online/) en [learnprogramming.online](https://learnprogramming.online/) met de belangrijkste punten die lessen.
+
+
