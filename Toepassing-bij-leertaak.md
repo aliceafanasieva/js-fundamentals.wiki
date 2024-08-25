@@ -1,4 +1,7 @@
 Ik heb wat ik heb geleerd toegepast in volgende:  
 
+### Proof-of-concept
 
-* CODEVOORBEELD *
+Ik heb mijn kennis over de for-loop maken toegepast in dit code:
+
+<img width="719" alt="image" src="https://github.com/user-attachments/assets/93108cd1-d6a3-4dda-8170-4b591ec2e0d2">
