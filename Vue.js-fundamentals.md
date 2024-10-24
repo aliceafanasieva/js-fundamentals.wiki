@@ -1,0 +1,1 @@
+Ik ga een tutorial volgen van vue.js en beschrijf hier mijn progress. 
