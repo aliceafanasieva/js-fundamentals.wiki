@@ -1,1 +1,0 @@
-In dit stuk leer ik meer over componenten. 
